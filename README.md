@@ -8,153 +8,123 @@
 
 ---
 
+## 👩‍💼 Professional Profile
+
+**W.W.K. Nethmi Shehani** is an aspiring Business Analyst from Sri Lanka with an educational background in Software Engineering.
+
+She is interested in Business Analysis, Requirement Gathering, Stakeholder Communication, Requirement Analysis, Gap Analysis, and Business Process Improvement.
+
+She is currently developing practical Business Analysis skills through hands-on projects, continuous learning, and professional development.
+
+---
+
 ## 👩‍💻 About Me
 
-I'm **W.W.K. Nethmi Shehani**, an aspiring Business Analyst with an interest in understanding business problems, gathering requirements, communicating with stakeholders, and identifying effective solutions.
-
-With a background in Software Engineering, I have knowledge of software development and technical concepts. I am continuously developing my Business Analysis and technical skills through practical projects, learning, and professional development.
-
-- 🎯 Currently focusing on **Business Analysis**.
-- 📊 Interested in **Requirement Gathering and Requirement Analysis**.
-- 🤝 Passionate about **Stakeholder Communication**.
-- 🔍 Interested in **Business Process Improvement and Problem Solving**.
-- 💻 Background in **Software Development**.
-- ✍️ Writing articles about **Business Analysis and Software Development**.
-- 🌱 Always learning and improving my skills.
+- 🎓 Software Engineering HND Student.
+- 💼 Aspiring Business Analyst.
+- 🔍 Interested in understanding business problems and finding suitable solutions.
+- 🤝 Passionate about Stakeholder Communication.
+- 📚 Continuously learning and improving my Business Analysis skills.
+- 🌱 Currently developing practical BA knowledge through projects and self-learning.
+- 🎯 My goal is to start my career as a Business Analyst.
 
 ---
 
 ## 📊 Business Analysis Skills
 
-- 🔹 Business Analysis Fundamentals
-- 🔹 Requirement Gathering
-- 🔹 Stakeholder Communication
-- 🔹 Requirement Analysis
-- 🔹 Gap Analysis
-- 🔹 Business Process Analysis
-- 🔹 User Stories
-- 🔹 Use Case Diagrams
-- 🔹 Agile Fundamentals
+- Business Analysis Fundamentals
+- Requirement Gathering
+- Stakeholder Communication
+- Requirement Analysis
+- Business Process Analysis
+- Gap Analysis
+- Business Problem Solving
+- Solution Evaluation
+- Agile & Waterfall Methodologies
+- Software Development Life Cycle (SDLC)
+- Use Case Diagrams
+- User Stories
+- Business Requirement Documentation
 
 ---
 
-## 💻 Technical Skills & Tools
+## 🛠️ Technical Skills & Tools
 
 <p align="left">
-  <a href="https://www.java.com/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="45" height="45"/>
-  </a>
-  <a href="https://spring.io/projects/spring-boot">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" width="45" height="45"/>
-  </a>
-  <a href="https://www.w3.org/html/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="45" height="45"/>
-  </a>
-  <a href="https://www.w3schools.com/css/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="45" height="45"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45" height="45"/>
-  </a>
-  <a href="https://www.mysql.com/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="45" height="45"/>
-  </a>
-  <a href="https://getbootstrap.com/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="45" height="45"/>
-  </a>
-  <a href="https://www.docker.com/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="45" height="45"/>
-  </a>
-  <a href="https://www.figma.com/">
-    <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" width="45" height="45"/>
-  </a>
+  <img src="https://skillicons.dev/icons?i=java,spring,html,css,js,mysql,bootstrap,docker,figma,git,github,vscode" />
 </p>
 
 ---
 
-## 🚀 My Projects
+## 📂 Projects
 
 ### 📊 Business Analysis Projects
 
-- **Medehelp** – Digital Hospital Management System.
+- **Medehelp** – Digital Hospital Management System (In Progress).
 - **MediQueue** – Clinic Appointment & Queue Management System.
 
 ### 💻 Software Development Projects
 
 - **BrainQuest** – Brain Training Mobile Application.
-- **Connect-4 Game** – Java-based Game.
-- **Layered Recycle** – Java Project.
-- **Recycle Project MVC** – Java MVC Project.
-- **Restaurant POS** – Point of Sale System.
-- **Project Portfolio** – Web Development Project.
+- **Connect-4 Game** – Interactive Connect-4 Game.
+- **Restaurant POS** – Restaurant Point of Sale System.
+- **Recycle Project MVC** – MVC-based Software Project.
+- **Layered Recycle** – Layered Architecture Software Project.
 
 ---
 
-## ✍️ My Articles
+## ✍️ Articles & Publications
 
-I enjoy sharing my knowledge and learning experiences through articles about Business Analysis, Project Management, Networking, and Artificial Intelligence.
+I enjoy sharing my knowledge and learning experiences through technical and professional articles.
 
-### 📚 Articles & Publications
+### Medium Articles
 
-**1. What is Business Analysis and Why is it Important in Software Development?**
+1. [Project Management: From Planning to Successful Delivery](https://medium.com/@kaveeshanethmi0705/project-management-from-planning-to-successful-delivery-2b8dcca02781)
 
-- [Read on Medium](https://medium.com/@kaveeshanethmi0705/what-is-business-analysis-and-why-is-it-important-in-software-development-c3afb033df50)
-- [Read on LinkedIn](https://lnkd.in/p/gazjE-Yz)
+2. [What is Business Analysis and Why is it Important in Software Development?](https://medium.com/@kaveeshanethmi0705/what-is-business-analysis-and-why-is-it-important-in-software-development-c3afb033df50)
 
-**2. Project Management: From Planning to Successful Delivery**
+3. [How Devices Communicate in a Network](https://medium.com/@kaveeshanethmi0705/how-devices-communicate-in-a-network-d66e0656f873)
 
-- [Read on Medium](https://medium.com/@kaveeshanethmi0705/project-management-from-planning-to-successful-delivery-2b8dcca02781)
-- [Read on LinkedIn](https://lnkd.in/p/gjetCTwy)
-
-**3. How Devices Communicate in a Network**
-
-- [Read on Medium](https://medium.com/@kaveeshanethmi0705/how-devices-communicate-in-a-network-d66e0656f873)
-- [Read on LinkedIn](https://lnkd.in/p/gnCndUXx)
-
-**4. Best AI Tools Every Software Engineer Should Know in 2026**
-
-- [Read on Medium](https://medium.com/@kaveeshanethmi0705/best-ai-tools-every-software-engineer-should-know-in-2026-a39bd84fc374)
-- [Read on LinkedIn](https://lnkd.in/p/gfj38m6R)
-
-More articles coming soon!
+4. [Best AI Tools Every Software Engineer Should Know in 2026](https://medium.com/@kaveeshanethmi0705/best-ai-tools-every-software-engineer-should-know-in-2026-a39bd84fc374)
 
 ---
 
-## 📜 Certifications & Learning
+## 🎓 Certifications & Learning
 
-- Business Analysis Learning
-- Project Management Fundamentals
-- Interpersonal Skills
-- Software Engineering Education
+- Business Analysis Learning & Professional Development.
+- Project Management Fundamentals.
+- Interpersonal Skills Development.
+- Software Engineering Education.
+- Continuous Self-Learning.
 
 ---
 
 ## 🌐 Connect With Me
 
 <p align="left">
-  <a href="https://linkedin.com/in/nethmishehani" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-00BFFF?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
 
-  <a href="https://github.com/Kaveesha-Nethmi-Shehani" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Follow-1B1F3B?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+<a href="https://www.linkedin.com/in/k-nethmi-shehani-76071b3a7/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+</a>
 
-  <a href="https://instagram.com/w.w.nethmishehani" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-Follow-6C3CE9?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
+<a href="https://github.com/Kaveesha-Nethmi-Shehani" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+</a>
+
+<a href="https://instagram.com/w.w.nethmishehani" target="_blank">
+  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+
+<a href="mailto:kaveeshanethmi0705@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
 </p>
-
-📧 **Email:** kaveeshanethmi0705@gmail.com
 
 ---
 
-<h3 align="center">
-  ⭐ Thank you for visiting my GitHub profile!
-</h3>
-
 <p align="center">
-  <i>Learning • Growing • Building a Better Future</i>
+  Thank you for visiting my GitHub profile! 💙
 </p>
 
 <p align="center">
