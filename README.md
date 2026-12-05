@@ -1,16 +1,142 @@
-<h1 align="center">Hi 👋, I'm Kaveesha Nethmi Shehani</h1>
-<h3 align="center">A passionate frontend developer from Sri Lanka</h3>
+<h1 align="center">Hi 👋, I'm W.W.K. Nethmi Shehani</h1>
 
-- 📫 How to reach me **kaveeshanethmi0705@gmail.com**
+<h3 align="center">Aspiring Business Analyst | Software Engineering Background</h3>
 
-- 💬 Ask me about **Java, Spring Boot, HTML, CSS, JavaScript, MySQL, UI/UX Design, Docker**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/nethmishehani" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nethmishehani" height="30" width="40" /></a>
-<a href="https://fb.com/wk shehani" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="wk shehani" height="30" width="40" /></a>
-<a href="https://instagram.com/w.w.nethmishehani" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="w.w.nethmishehani" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&height=60&lines=Aspiring+Business+Analyst;Business+Problem+Solver;Stakeholder+Communication+Enthusiast;Software+Engineering+Background" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
+---
+
+## 👩‍💻 About Me
+
+I'm **W.W.K. Nethmi Shehani**, an aspiring Business Analyst with an interest in understanding business problems, gathering requirements, communicating with stakeholders, and identifying effective solutions.
+
+With a background in Software Engineering, I have knowledge of software development and technical concepts. I am continuously developing my Business Analysis and technical skills through practical projects, learning, and professional development.
+
+- 🎯 Currently focusing on **Business Analysis**.
+- 📊 Interested in **Requirement Gathering and Requirement Analysis**.
+- 🤝 Passionate about **Stakeholder Communication**.
+- 🔍 Interested in **Business Process Improvement and Problem Solving**.
+- 💻 Background in **Software Development**.
+- ✍️ Writing articles about **Business Analysis and Software Development**.
+- 🌱 Always learning and improving my skills.
+
+---
+
+## 📊 Business Analysis Skills
+
+- 🔹 Business Analysis Fundamentals
+- 🔹 Requirement Gathering
+- 🔹 Stakeholder Communication
+- 🔹 Requirement Analysis
+- 🔹 Gap Analysis
+- 🔹 Business Process Analysis
+- 🔹 User Stories
+- 🔹 Use Case Diagrams
+- 🔹 Agile Fundamentals
+
+---
+
+## 💻 Technical Skills & Tools
+
+<p align="left">
+  <a href="https://www.java.com/">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="45" height="45"/>
+  </a>
+  <a href="https://spring.io/projects/spring-boot">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" width="45" height="45"/>
+  </a>
+  <a href="https://www.w3.org/html/">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="45" height="45"/>
+  </a>
+  <a href="https://www.w3schools.com/css/">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="45" height="45"/>
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45" height="45"/>
+  </a>
+  <a href="https://www.mysql.com/">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="45" height="45"/>
+  </a>
+  <a href="https://getbootstrap.com/">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="45" height="45"/>
+  </a>
+  <a href="https://www.docker.com/">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="45" height="45"/>
+  </a>
+  <a href="https://www.figma.com/">
+    <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" width="45" height="45"/>
+  </a>
+</p>
+
+---
+
+## 🚀 My Projects
+
+### 📊 Business Analysis Projects
+
+- **Medehelp** – Digital Hospital Management System.
+- **MediQueue** – Clinic Appointment & Queue Management System.
+
+### 💻 Software Development Projects
+
+- **BrainQuest** – Brain Training Mobile Application.
+- **Connect-4 Game** – Java-based Game.
+- **Layered Recycle** – Java Project.
+- **Recycle Project MVC** – Java MVC Project.
+- **Restaurant POS** – Point of Sale System.
+- **Project Portfolio** – Web Development Project.
+
+---
+
+## ✍️ My Articles
+
+I enjoy sharing my knowledge and learning experiences through articles about Business Analysis and Software Development.
+
+- 📖 **What is Business Analysis and Why is it Important in Software Development?**
+
+More articles coming soon!
+
+---
+
+## 📜 Certifications & Learning
+
+- Business Analysis Learning
+- Project Management Fundamentals
+- Interpersonal Skills
+- Software Engineering Education
+
+---
+
+## 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://linkedin.com/in/nethmishehani" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-00D9FF?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+
+  <a href="https://github.com/Kaveesha-Nethmi-Shehani" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Follow-1B1F3B?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+
+  <a href="https://instagram.com/w.w.nethmishehani" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-Follow-A78BFA?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
+</p>
+
+📧 **Email:** kaveeshanethmi0705@gmail.com
+
+---
+
+<h3 align="center">
+  <span style="color:#00D9FF;">⭐ Thank you for visiting my GitHub profile!</span>
+</h3>
+
+<p align="center">
+  <i>Learning • Growing • Building a Better Future</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B1F3B,50:6C3CE9,100:00D9FF&height=120&section=footer"/>
+</p>
