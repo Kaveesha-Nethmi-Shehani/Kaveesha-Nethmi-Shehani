@@ -3,7 +3,7 @@
 <h3 align="center">Aspiring Business Analyst | Software Engineering Background</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&height=60&lines=Aspiring+Business+Analyst;Business+Problem+Solver;Stakeholder+Communication+Enthusiast;Software+Engineering+Background" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&height=60&lines=Aspiring+Business+Analyst;Business+Problem+Solver;Stakeholder+Communication+Enthusiast;Software+Engineering+Background" />
 </p>
 
 ---
@@ -92,9 +92,29 @@ With a background in Software Engineering, I have knowledge of software developm
 
 ## ✍️ My Articles
 
-I enjoy sharing my knowledge and learning experiences through articles about Business Analysis and Software Development.
+I enjoy sharing my knowledge and learning experiences through articles about Business Analysis, Project Management, Networking, and Artificial Intelligence.
 
-- 📖 **What is Business Analysis and Why is it Important in Software Development?**
+### 📚 Articles & Publications
+
+**1. What is Business Analysis and Why is it Important in Software Development?**
+
+- [Read on Medium](https://medium.com/@kaveeshanethmi0705/what-is-business-analysis-and-why-is-it-important-in-software-development-c3afb033df50)
+- [Read on LinkedIn](https://lnkd.in/p/gazjE-Yz)
+
+**2. Project Management: From Planning to Successful Delivery**
+
+- [Read on Medium](https://medium.com/@kaveeshanethmi0705/project-management-from-planning-to-successful-delivery-2b8dcca02781)
+- [Read on LinkedIn](https://lnkd.in/p/gjetCTwy)
+
+**3. How Devices Communicate in a Network**
+
+- [Read on Medium](https://medium.com/@kaveeshanethmi0705/how-devices-communicate-in-a-network-d66e0656f873)
+- [Read on LinkedIn](https://lnkd.in/p/gnCndUXx)
+
+**4. Best AI Tools Every Software Engineer Should Know in 2026**
+
+- [Read on Medium](https://medium.com/@kaveeshanethmi0705/best-ai-tools-every-software-engineer-should-know-in-2026-a39bd84fc374)
+- [Read on LinkedIn](https://lnkd.in/p/gfj38m6R)
 
 More articles coming soon!
 
@@ -113,7 +133,7 @@ More articles coming soon!
 
 <p align="left">
   <a href="https://linkedin.com/in/nethmishehani" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-00D9FF?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-00BFFF?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 
   <a href="https://github.com/Kaveesha-Nethmi-Shehani" target="_blank">
@@ -121,7 +141,7 @@ More articles coming soon!
   </a>
 
   <a href="https://instagram.com/w.w.nethmishehani" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-Follow-A78BFA?style=for-the-badge&logo=instagram&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Instagram-Follow-6C3CE9?style=for-the-badge&logo=instagram&logoColor=white"/>
   </a>
 </p>
 
@@ -130,7 +150,7 @@ More articles coming soon!
 ---
 
 <h3 align="center">
-  <span style="color:#00D9FF;">⭐ Thank you for visiting my GitHub profile!</span>
+  ⭐ Thank you for visiting my GitHub profile!
 </h3>
 
 <p align="center">
@@ -138,5 +158,5 @@ More articles coming soon!
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B1F3B,50:6C3CE9,100:00D9FF&height=120&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B1F3B,50:00BFFF,100:6C3CE9&height=120&section=footer"/>
 </p>
